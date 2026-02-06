@@ -17,3 +17,7 @@ A full-stack web application that evaluates and tracks student placement readine
 ## How to Run
 
 1. Install dependencies
+2. Configure MySQL in `db.js`
+3. Start server
+4. Open in browser
+
