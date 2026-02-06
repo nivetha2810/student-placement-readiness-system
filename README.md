@@ -21,3 +21,13 @@ A full-stack web application that evaluates and tracks student placement readine
 3. Start server
 4. Open in browser
 
+## Screenshots
+
+### Home Page
+![Home](screenshots/home.png)
+
+### Result Page
+![Result](screenshots/result.png)
+
+### Records Page
+![Records](screenshots/records.png)
