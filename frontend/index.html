@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Placement Readiness System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2 class="title">Student Placement Readiness System</h2>
+    <p class="subtitle">
+        Measure your placement readiness through key technical and communication signals
+    </p>
+
+    <form id="readinessForm" class="card">
+
+        <div class="section">
+            <h3>Technical Indicators</h3>
+            <div class="skills">
+                <label class="skill-card">
+                    <input type="checkbox" id="dsa"> DSA Knowledge
+                </label>
+
+                <label class="skill-card">
+                    <input type="checkbox" id="projects"> Projects Built
+                </label>
+
+                <label class="skill-card">
+                    <input type="checkbox" id="oop"> OOP Concepts
+                </label>
+
+                <label class="skill-card">
+                    <input type="checkbox" id="git"> Git Usage
+                </label>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>Communication Level (1–5)</h3>
+            <input type="number" id="communication" min="1" max="5" required>
+        </div>
+
+        <button type="submit">Check Readiness</button>
+        <button type="button" id="viewRecords">View Previous Records</button>
+
+    </form>
+
+    <div id="result" class="result"></div>
+    <div id="recordsSection"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
